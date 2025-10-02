@@ -1,0 +1,85 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0%;
+    padding: 0%;
+    background-color: #ffffffd3;
+    color: #567c8d;
+    
+
+}
+
+#header{
+    background-color: #567c8d;
+    padding: 20px;
+    text-align: center;
+    color: #ffffffea;
+    font-size: 15px;
+    position: relative;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+    text-align: center;
+}
+
+.profil{
+    width: 300px;
+    text-align: center;
+    margin-bottom: 5px;
+    width: 80%;
+}
+
+.profil img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    align-items: center;
+    object-fit: cover;
+    border: 3px solid #567c8d;
+    box-sizing: border-box;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+    
+}
+
+.galeri{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 900px;
+    gap: 20px;
+    align-items: center;
+}
+
+.galeri h2{
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.kartu-aktivitas{
+    background-color:  #feffff;
+    padding: 15px 20px;
+    border: 1px #567c8d solid;
+    border-radius: 10px;
+    flex-basis: 250px;
+    width: 200px;
+    height: 200px;
+    box-sizing: border-box;
+    box-shadow:0 2px 5px #265469;
+    transition: box-shadow 0.5s ease, border-color 0.5s ease;
+    
+}
+
+.kartu-aktivitas:hover{
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    border-color: #03fbe6;
+    
+}
